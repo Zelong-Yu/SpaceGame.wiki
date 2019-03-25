@@ -1,1 +1,3 @@
-Backgroud 
+Stardate 48018.8, a Galatic economic crisis swept across the United Federation of Planets.
+The once forgotten concept of "Money" made its way back. The Starfleet has been privatized.
+The Starfleet command secretly orders you, Captain Kirk's grandson, to earn $10,000 space dollars to save the Starfleet from financially ruined, through trading unspeakable goods...
